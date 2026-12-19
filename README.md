@@ -1,41 +1,33 @@
-<div align="center">
-  <img src="assets/tamasban-icon.png" alt="Tamasban app icon" width="112" />
-  <h1>Tamasban</h1>
-  <p><strong>Manage unwanted Android calls with rules you control.</strong></p>
-  <p>
-    <a href="https://github.com/BARYOPRO/Tamasban/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20Release-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Download the latest Tamasban release" /></a>
-    <a href="https://github.com/BARYOPRO/Tamasban/releases/latest"><img src="https://img.shields.io/badge/Choose-Universal%20APK-111827?style=for-the-badge&logo=github&logoColor=white" alt="Choose the Universal APK" /></a>
-  </p>
-  <p>Built by <strong>Ehsan Farzian</strong></p>
-</div>
+# SorivaGuard
 
----
+**A practical Android call-screening app built around your own rules.** SorivaGuard lets you decide which incoming calls should be allowed or blocked, directly on your device.
 
-## About
+[Download the latest available release](https://github.com/BARYOPRO/SorivaGuard/releases/latest) · [View all releases](https://github.com/BARYOPRO/SorivaGuard/releases)
 
-Tamasban is an Android call-screening app that lets you decide which incoming calls should be allowed or blocked. Create your own rules for a full phone number or a prefix, and Android applies them to calls delivered to its screening service.
+## Features
 
-## Highlights
+- Create, edit, search, enable, and disable rules for full phone numbers or number prefixes.
+- Give allow rules priority over block rules.
+- Optionally screen unknown callers, numbers outside contacts and allow rules, or international numbers (excluding Iran’s +98 country code).
+- Maintain a separate list of important numbers and choose whether they bypass smart filters.
+- Review call events that Android actually sends to the screening service, with the decision reason and optional contact name.
+- Download a public GitHub release through the in-app updater. SorivaGuard displays release details and download progress; Android handles the final installation and asks for confirmation.
+- Keep rules and history locally. Call decisions do not depend on an account, a network connection, or the React Native interface.
 
-- **Your rules:** Allow or block numbers and prefixes you choose.
-- **Optional controls:** Manage unknown callers, international calls, and contacts-only screening separately.
-- **Recent activity:** Review recent call-screening decisions in the app.
-- **On-device by design:** Your rules and history stay on your phone. No account is needed to use your rules.
+## Installation
 
-## Download
+SorivaGuard requires Android 10 or later and must be selected in Android as the call-screening app. It does not replace your regular phone dialer. The operating system controls whether particular calls are delivered to the screening service, and device manufacturers or carriers may affect behavior.
 
-[**Get the latest release**](https://github.com/BARYOPRO/Tamasban/releases/latest)
+The SorivaGuard 1.0.0 package identity is new. It installs separately and does not overwrite an app installed with a different application ID. Existing GitHub releases are being retained; their historical APKs are unchanged.
 
-Tamasban is designed for **Android 10 and later**. If you are unsure which download fits your device, choose the **Universal APK**. Android handles the final installation and asks you to confirm it. Tamasban does not replace your regular phone dialer.
+## Privacy and limitations
 
-## Good to know
+Rules, settings, and history remain in the app’s private device storage. Contact names are looked up locally and require the optional Android contacts permission. SorivaGuard does not claim to identify every unknown caller or screen calls from messaging apps. Some calls may not be provided to Android’s screening service.
 
-Call handling can vary by Android version, phone manufacturer, and carrier. Some calls may not be delivered to Android's screening service. Tamasban follows rules you create; it is not a caller-identification service for every unknown number.
+## Project and support
 
-## This repository
-
-This repository provides product information and official APK downloads. The app's source code and signing key are not published here.
+The application is built by **Ehsan Farzian**. This repository contains product information and official release downloads; application source code and signing material are not published here.
 
 ## Copyright
 
-Copyright © 2026 Ehsan Farzian. All rights reserved. Tamasban and its original branding are attributed to Ehsan Farzian. Third-party components retain their respective licenses.
+Copyright © 2026 Ehsan Farzian. All rights reserved. SorivaGuard and its original branding are attributed to Ehsan Farzian. Third-party components retain their respective licenses.
