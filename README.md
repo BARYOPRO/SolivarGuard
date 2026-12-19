@@ -1,79 +1,41 @@
-<p align="center">
-  <img src="assets/tamasban-icon.png" alt="Tamasban app icon" width="128" />
-</p>
-
-<h1 align="center">Tamasban | تماس‌بان</h1>
-
-<p align="center"><strong>A simpler way to manage unwanted calls on Android.</strong><br />راهی ساده‌تر برای مدیریت تماس‌های ناخواسته در اندروید</p>
-
-<p align="center">
-  <a href="https://github.com/BARYOPRO/Tamasban/releases/latest">Download the latest release · دریافت آخرین نسخه</a>
-</p>
-
-<p align="center">Built by Ehsan Farzian · ساخته‌شده توسط احسان فرزیان</p>
+<div align="center">
+  <img src="assets/tamasban-icon.png" alt="Tamasban app icon" width="112" />
+  <h1>Tamasban</h1>
+  <p><strong>Manage unwanted Android calls with rules you control.</strong></p>
+  <p>
+    <a href="https://github.com/BARYOPRO/Tamasban/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20Release-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="Download the latest Tamasban release" /></a>
+    <a href="https://github.com/BARYOPRO/Tamasban/releases/latest"><img src="https://img.shields.io/badge/Choose-Universal%20APK-111827?style=for-the-badge&logo=github&logoColor=white" alt="Choose the Universal APK" /></a>
+  </p>
+  <p>Built by <strong>Ehsan Farzian</strong></p>
+</div>
 
 ---
 
-## فارسی
+## About
 
-### تماس‌بان چیست؟
+Tamasban is an Android call-screening app that lets you decide which incoming calls should be allowed or blocked. Create your own rules for a full phone number or a prefix, and Android applies them to calls delivered to its screening service.
 
-تماس‌بان یک برنامهٔ اندرویدی برای مدیریت تماس‌های ورودی است. شما مشخص می‌کنید کدام شماره‌ها یا پیش‌شماره‌ها مجاز باشند و کدام‌یک مسدود شوند؛ سپس اندروید این انتخاب‌ها را برای تماس‌هایی که به سرویس غربالگری می‌رسند اجرا می‌کند.
+## Highlights
 
-### امکانات
+- **Your rules:** Allow or block numbers and prefixes you choose.
+- **Optional controls:** Manage unknown callers, international calls, and contacts-only screening separately.
+- **Recent activity:** Review recent call-screening decisions in the app.
+- **On-device by design:** Your rules and history stay on your phone. No account is needed to use your rules.
 
-- ساخت فهرست شخصی شماره‌ها و پیش‌شماره‌های مجاز یا مسدود.
-- امکان استفاده از گزینه‌های جداگانه برای تماس‌های ناشناس، بین‌المللی یا فقط مخاطبان، با انتخاب خودتان.
-- مشاهدهٔ تصمیم‌های اخیر تماس در برنامه.
-- قواعد و تاریخچهٔ تماس روی خود گوشی نگه‌داری می‌شوند و برای استفاده از قواعد نیازی به حساب کاربری نیست.
+## Download
 
-### دریافت و شروع
+[**Get the latest release**](https://github.com/BARYOPRO/Tamasban/releases/latest)
 
-[دریافت آخرین نسخه از GitHub Releases](https://github.com/BARYOPRO/Tamasban/releases/latest)
+Tamasban is designed for **Android 10 and later**. If you are unsure which download fits your device, choose the **Universal APK**. Android handles the final installation and asks you to confirm it. Tamasban does not replace your regular phone dialer.
 
-تماس‌بان برای Android 10 و نسخه‌های جدیدتر ساخته شده است. هنگام راه‌اندازی، اندروید از شما می‌خواهد تماس‌بان را برای مدیریت تماس انتخاب کنید؛ این کار شماره‌گیر اصلی گوشی را جایگزین نمی‌کند. اگر نمی‌دانید کدام فایل با دستگاهتان سازگار است، فایل **Universal** را انتخاب کنید.
+## Good to know
 
-### نکته دربارهٔ پوشش تماس‌ها
+Call handling can vary by Android version, phone manufacturer, and carrier. Some calls may not be delivered to Android's screening service. Tamasban follows rules you create; it is not a caller-identification service for every unknown number.
 
-رفتار غربالگری تماس ممکن است با نسخهٔ اندروید، مدل گوشی و اپراتور تفاوت داشته باشد؛ بعضی تماس‌ها ممکن است اصلاً به سرویس مربوطه تحویل داده نشوند. تماس‌بان بر اساس قواعدی که خودتان می‌سازید کار می‌کند و سرویس شناسایی هویت همهٔ شماره‌های ناشناس نیست.
+## This repository
 
-### دربارهٔ این مخزن
-
-این صفحه برای معرفی تماس‌بان و دریافت نسخه‌های رسمی APK است؛ سورس‌کد برنامه در این مخزن عمومی قرار داده نشده است.
-
----
-
-## English
-
-### About Tamasban
-
-Tamasban is an Android app for managing incoming calls. Create your own allow or block rules for full phone numbers and prefixes, and Android applies them to calls that are delivered to its call-screening service.
-
-### What it offers
-
-- Personal allow and block lists for numbers and prefixes.
-- Optional, separate controls for unknown callers, international calls, and contacts-only screening.
-- A simple in-app history of recent call-screening decisions.
-- Your rules and history stay on your device; no account is needed to use your rules.
-
-### Download and get started
-
-[Get the latest release from GitHub](https://github.com/BARYOPRO/Tamasban/releases/latest)
-
-Tamasban is designed for Android 10 and later. During setup, Android asks you to select Tamasban for call screening; it does not replace your regular phone dialer. If you are unsure which download fits your device, choose the **Universal** APK.
-
-### Call-screening coverage
-
-Call handling may vary by Android version, phone manufacturer, and carrier. Some calls may not be delivered to Android's screening service. Tamasban follows rules you create; it is not a service that identifies every unknown caller.
-
-### About this repository
-
-This repository provides information about Tamasban and official APK downloads. The app's source code is not published in this public repository.
-
----
+This repository provides product information and official APK downloads. The app's source code and signing key are not published here.
 
 ## Copyright
 
-Copyright © 2026 Ehsan Farzian. All rights reserved.
-
-Tamasban and its original branding and materials are attributed to Ehsan Farzian. This notice does not change the licenses of third-party components used by the app.
+Copyright © 2026 Ehsan Farzian. All rights reserved. Tamasban and its original branding are attributed to Ehsan Farzian. Third-party components retain their respective licenses.
